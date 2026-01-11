@@ -1,4 +1,4 @@
-package com.taxi.model;
+ package com.taxi.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

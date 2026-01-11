@@ -25,3 +25,4 @@ public interface AdminDao extends JpaRepository<Admin, Integer> {
 			@Param("oldusername") String oldusername
 			);
 }
+ 

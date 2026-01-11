@@ -1,5 +1,0 @@
-package com.taxi.config;
-
-public class SecurityConfig {
-
-}
